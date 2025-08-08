@@ -1,0 +1,27 @@
+[
+  {
+    "type": "word",
+    "en": "accurate",
+    "cn": "准确的"
+  },
+  {
+    "type": "word",
+    "en": "maintain",
+    "cn": "维持；保持"
+  },
+  {
+    "type": "word",
+    "en": "benefit",
+    "cn": "好处；使受益"
+  },
+  {
+    "type": "sentence",
+    "en": "Please pay attention to the instructions.",
+    "cn": "请注意这些说明。"
+  },
+  {
+    "type": "sentence",
+    "en": "The new method is more efficient.",
+    "cn": "新方法更加高效。"
+  }
+]
